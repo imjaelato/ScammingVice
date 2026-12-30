@@ -103,3 +103,12 @@ Keep only one version of ScammingVice active at a time. Do not run the standalon
 Close the game and remove ScammingVice.luau from your scripts directory. Retain your backed-up save data if you intend to reinstall later.
 
 **For offline Story Mode use only.**
+
+## Credits & Acknowledgments
+
+- **Vice Hustling** — Inspiration for the immersive criminal roleplay and alternative economy mechanics.
+- **VISE** — Scripting framework that makes this modification possible.
+- **VODKA** — Runtime environment used to support the modification.
+- **imjaelato (Trap Life)** — ScammingVice development and gameplay design.
+
+Thank you to the modding community for its continued work and contributions.
