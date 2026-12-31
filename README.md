@@ -4,15 +4,13 @@
 
 Start with a mailbox search, buy a used laptop and put together a mobile workstation. When you're ready to expand, recruit runners and choose where to meet them. Your phone keeps track of the crew, your gear and the fictional BuckCoin market.
 
-**[Download v2.5.0 RC1 for Windows](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0-RC1.zip)** · [Release notes and checksum](update.md)
+**[Download v2.5.0 Final for Windows](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0.zip)** · [Release notes and checksum](update.md)
 
-The GitHub tag is `v2.5.0`. Its attached installer is **RC1**. Use the named ZIP above. The loose script and GitHub's automatic source archives lack the matching ASI plugin.
+Use **ScammingVice-v2.5.0.zip** for the matching script and ASI plugin. The loose script in this repository is an earlier build, and GitHub’s automatic source archives lack the plugin.
 
 [Gallery](#gallery) · [Install or update](#install-or-update) · [Controls](#controls) · [Release history](update.md) · [Report a bug](https://github.com/imjaelato/ScammingVice/issues/new/choose)
 
 ## Gallery
-
-These previews include the four-tab phone and crew features from v2.5.0 Final. The current RC1 download has an earlier interface and feature set.
 
 ![Welcome to Leonida and the ScammingVice story mode experience](docs/gallery/02-welcome.jpg)
 
@@ -54,14 +52,14 @@ The runtime is separate. Vice Hustling and Homestead are optional. All profiles,
    scripts/ScammingVice.luau
    ```
 
-4. Start offline Story Mode and open ScammingVice on the phone. Check `vise.log` for build `6035bc846f71` and `Native cash bridge connected`. If the check fails, close the game and verify the folder, versions and file pair before spending.
+4. Start offline Story Mode and open ScammingVice on the phone. Check `vise.log` for build `d85982f414f6` and `PASS ticks=60`. If the check fails, close the game and verify the folder, versions and file pair before spending.
 
 > **Keep your progress.** The ledger follows the installation across characters and saves. Preserve `market2` and `wallet2`. If a payment is uncertain, stop and check BuckMe before trying again.
 
 ## Your first session
 
 - **Start small.** Search mailboxes or visit the Scammer Plug for ready-made items. Watch for witnesses and teller reactions.
-- **Build a workstation.** Compare used equipment at electronics stores with new stock from the Equipment Plug. Place your printer close to the laptop. Printing uses a profile, ink and blank stock.
+- **Build a workstation.** Compare used equipment at electronics stores with new stock from the Equipment Plug. Place your printer within 1.5 m of the laptop. Printing uses a profile, ink and blank stock.
 - **Manage your gear.** Use Inventory to place or retrieve equipment. Check condition before a job and visit an electronics store for repairs. Skimmers only fit supported fixtures.
 - **Follow the market.** Use BuckCoin to check the chart and review trades. All prices and balances are simulated in-game.
 
@@ -73,11 +71,13 @@ The runtime is separate. Vice Hustling and Homestead are optional. All profiles,
 | Interact | F | Triangle |
 | Select | Enter | Cross |
 | Back | Backspace | Circle |
-| Switch tabs | Left / Right or 1 / 2 | — |
-| Rotate equipment | Mouse wheel or U / O | — |
-| Place / cancel | Left click / right click | — |
+| Switch tabs | Left / Right or 1–4 | — |
+| Rotate equipment | Mouse wheel or U / O | L2 |
+| Place / cancel | Left click / right click | Cross / Circle |
 
-In RC1, use the mouse for placement. Press **R** to return home if the phone screen is blank. Purchases are immediate.
+**Placing equipment** — Open Inventory → Equipment, select an item and release Select before aiming. A standalone printer has its own pickup prompt.
+
+**Recruiting runners** — Aim at a nearby pedestrian with the right mouse button and hold **E** to save a candidate. Hire through Crew. Press **G** outdoors to add meetup locations. Give assignments at a meetup, then end it so the runners can get to work.
 
 ## Troubleshooting and rollback
 

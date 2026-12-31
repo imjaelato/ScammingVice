@@ -9,7 +9,7 @@ body:
     id: build
     attributes:
       label: ZIP filename or build marker
-      placeholder: ScammingVice-v2.5.0-RC1.zip
+      placeholder: ScammingVice-v2.5.0.zip
     validations:
       required: true
   - type: input

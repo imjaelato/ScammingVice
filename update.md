@@ -2,21 +2,21 @@
 
 [Installation and controls](README.md) · [All releases](https://github.com/imjaelato/ScammingVice/releases)
 
-## [v2.5.0 RC1 · Skimmers and economy](https://github.com/imjaelato/ScammingVice/releases/tag/v2.5.0)
+## [v2.5.0 Final · The Crew & Expansion Update](https://github.com/imjaelato/ScammingVice/releases/tag/v2.5.0)
 
-The release page uses the tag `v2.5.0`. Check the ZIP name for **RC1** and the startup marker for `6035bc846f71`.
+**[Download ScammingVice-v2.5.0.zip](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0.zip)** · Build `d85982f414f6`
 
-- Search mailboxes for a low-cost start and watch for witnesses.
-- Manage Standard and Bluetooth skimmers from Inventory. Supported fixtures include ATMs, pumps and registers.
-- Use the laptop for fictional card production and manage supplies from the phone.
-- Install the bundled native plugin alongside the Luau script. Finish pending transactions before updating and keep your existing ledger.
+- Use the four phone tabs to manage Inventory, trade BuckCoin, direct your Crew and find destinations in Explore.
+- Recruit nearby pedestrians, rotate meetup locations and assign jobs. Runner ranks and penalties for lower-tier jobs are gone. Your share remains 70%.
+- Trade in smaller increments, check Market Help and follow temporary events in Word on the Street.
+- Place equipment with a controller, retrieve standalone printers and mount Bluetooth and ViceLink skimmers upright.
 
-**[ScammingVice-v2.5.0-RC1.zip](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0-RC1.zip)**
+When upgrading, install both files from the ZIP and preserve the existing ledger. Follow the [upgrade steps](README.md#install-or-update) before starting the game.
 
 SHA-256
 
 ```text
-077f6792cf96331b87d7c0b7d28518f83877416b29be59c5f1f6c477b69906f0
+7b103296051b52c195f47ae48fb284cd833de83704b1d173ed6ccc91dd907bfa
 ```
 
 ## [v2.3.20 · Expanded immersion](https://github.com/imjaelato/ScammingVice/releases/tag/v2.3.20)
