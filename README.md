@@ -1,4 +1,4 @@
-# ScammingVice
+![ScammingVice](docs/gallery/01-scammingvice.jpg)
 
 **A new criminal hustle comes to Vice City.** A standalone mod by [imjaelato · Trap Life](https://github.com/imjaelato) for offline GTA VI Story Mode.
 
@@ -8,7 +8,29 @@ Start with a mailbox search, buy a used laptop and put together a mobile worksta
 
 The GitHub tag is `v2.5.0`. Its attached installer is **RC1**. Use the named ZIP above. The loose script and GitHub's automatic source archives lack the matching ASI plugin.
 
-[Install or update](#install-or-update) · [Controls](#controls) · [Release history](update.md) · [Report a bug](https://github.com/imjaelato/ScammingVice/issues/new/choose)
+[Gallery](#gallery) · [Install or update](#install-or-update) · [Controls](#controls) · [Release history](update.md) · [Report a bug](https://github.com/imjaelato/ScammingVice/issues/new/choose)
+
+## Gallery
+
+These previews include the four-tab phone and crew features from v2.5.0 Final. The current RC1 download has an earlier interface and feature set.
+
+![Welcome to Leonida and the ScammingVice story mode experience](docs/gallery/02-welcome.jpg)
+
+![Three ways to earn in game with ready-made items, a workstation or a crew](docs/gallery/03-ways-to-earn.jpg)
+
+![The Equipment Plug, electronics repairs and equipment inventory](docs/gallery/04-equipment.jpg)
+
+![BuckCoin, the fictional currency traded in the phone app](docs/gallery/05-buckcoin.jpg)
+
+![In-game banks, payday stores and ATMs across Leonida](docs/gallery/06-banking.jpg)
+
+![Standard and Bluetooth skimmers shown on in-game fixtures](docs/gallery/07-skimmers.jpg)
+
+![The phone app showing inventory, crew, street news and career stats](docs/gallery/08-phone.jpg)
+
+![Getting started with guides, waypoints and crew progression](docs/gallery/09-guides.jpg)
+
+[Back to top](#readme) · [Installation instructions](#install-or-update)
 
 ## Before you install
 
