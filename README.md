@@ -6,7 +6,7 @@ Start with a mailbox search, buy a used laptop and put together a mobile worksta
 
 **[Download v2.5.0 Final for Windows](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0.zip)** · [Release notes and checksum](update.md)
 
-Use **ScammingVice-v2.5.0.zip** for the matching script and ASI plugin. The loose script in this repository is an earlier build, and GitHub’s automatic source archives lack the plugin.
+Use **ScammingVice-v2.5.0.zip** for the matching script and ASI plugin. GitHub’s automatic source archives lack the plugin.
 
 [Gallery](#gallery) · [Install or update](#install-or-update) · [Controls](#controls) · [Release history](update.md) · [Report a bug](https://github.com/imjaelato/ScammingVice/issues/new/choose)
 
