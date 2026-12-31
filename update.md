@@ -1,230 +1,32 @@
-# ScammingVice | An Immersive Criminal Roleplay Experience
+# ScammingVice release history
 
-**A new criminal hustle comes to Vice City.**
+[Installation and controls](README.md) · [All releases](https://github.com/imjaelato/ScammingVice/releases)
 
-From searching mailboxes for your first score to building your own operation, ScammingVice introduces an entirely new way to make money in GTA VI Story Mode.
+## [v2.5.0 RC1 · Skimmers and economy](https://github.com/imjaelato/ScammingVice/releases/tag/v2.5.0)
 
-Build a workstation, invest in cryptocurrency, purchase fictional profiles, manage equipment, interact with vendors, and expand your operation while avoiding unwanted police attention.
+The release page uses the tag `v2.5.0`. Check the ZIP name for **RC1** and the startup marker for `6035bc846f71`.
 
-Designed around immersion, progression, risk, and reward, ScammingVice brings another layer of criminal roleplay to the streets of Leonida.
+- Search mailboxes for a low-cost start and watch for witnesses.
+- Manage Standard and Bluetooth skimmers from Inventory. Supported fixtures include ATMs, pumps and registers.
+- Use the laptop for fictional card production and manage supplies from the phone.
+- Install the bundled native plugin alongside the Luau script. Finish pending transactions before updating and keep your existing ledger.
 
-## Features
+**[ScammingVice-v2.5.0-RC1.zip](https://github.com/imjaelato/ScammingVice/releases/download/v2.5.0/ScammingVice-v2.5.0-RC1.zip)**
 
-### BuckCoin Cryptocurrency Market
+SHA-256
 
-Experience a fully integrated fictional cryptocurrency economy directly from your in-game phone.
+```text
+077f6792cf96331b87d7c0b7d28518f83877416b29be59c5f1f6c477b69906f0
+```
 
-- Buy and sell BuckCoin (BKC).
-- Dynamic cryptocurrency prices.
-- Bull and bear markets.
-- Interactive price charts.
-- Market news and notifications.
-- Transaction history.
-- Integrated BuckMe payments.
+## [v2.3.20 · Expanded immersion](https://github.com/imjaelato/ScammingVice/releases/tag/v2.3.20)
 
-### Brians Club Marketplace
+Electronics stores began offering used laptops and printers at a discount. Used gear has less durability, and used laptops print more slowly. Stores also gained resale, including broken equipment. The Scammer Plug introduced ready-made checks for players without a workstation.
 
-Access a fictional underground marketplace through your personal laptop.
+## [v2.1.4 · Interaction and immersion](https://github.com/imjaelato/ScammingVice/releases/tag/v2.1.4)
 
-- 35 fictional profiles.
-- Five product tiers: Bronze, Silver, Gold, Platinum, and Premium.
-- Different purchase prices, potential rewards, and risk levels.
-- Integrated BuckCoin payments.
-- Profile and product inventory management.
+Nearby interactions moved to **F** for laptops, equipment dealers, electronics vendors and tellers. The update also revised transaction countdowns and reduced accidental menu input.
 
-### Build Your Own Workstation
+## [v2.1.0 · Trap Life](https://github.com/imjaelato/ScammingVice/releases/tag/Script)
 
-Create an operation wherever you choose. Purchase equipment, find a suitable location, and build your personal workstation.
-
-- New and used laptops.
-- New and used printers.
-- Physical equipment placement and retrieval.
-- Equipment durability and maintenance.
-- Equipment repairs and resale.
-- Consumable supplies and inventory management.
-- Fictional check and card production.
-- Distinct equipment models.
-
-Your operation is mobile. Pick up your equipment and relocate whenever necessary.
-
-### Skimmer Equipment
-
-Expand your operation with two new types of fictional electronic equipment.
-
-- Standard and Bluetooth equipment variants.
-- Interactive placement at supported in-game locations.
-- Equipment storage and durability.
-- Map markers for deployed equipment.
-- Equipment retrieval and inventory integration.
-- Police confiscation risks.
-
-### Mailbox Activities
-
-Start from the bottom without investing thousands of dollars into equipment.
-
-- Search mailboxes throughout the world.
-- Discover randomized fictional items.
-- Daily interaction limits.
-- NPC witness reactions.
-
-### Equipment Plug
-
-Visit the Equipment Plug to purchase new equipment and supplies for your operation.
-
-- New laptops and printers.
-- Consumable supplies.
-- Physical vendor interactions.
-- Animated cash exchanges.
-
-### Electronics Stores
-
-Purchase affordable used equipment from participating electronics stores.
-
-- Discounted laptops and printers.
-- Equipment repairs.
-- Equipment resale.
-- BuckMe and cash payment support.
-- Interactive vendor animations.
-
-Used equipment offers a cheaper entry point but comes with reduced durability.
-
-### Scammer Plug
-
-Not interested in building a workstation immediately? Purchase ready-made fictional products directly from a dedicated underground vendor.
-
-- Five available product tiers.
-- Different prices and potential rewards.
-- Dynamic product availability.
-- Physical purchase animations.
-
-### Banking & ATM Gameplay
-
-Interact with participating banks, payday stores, and ATMs throughout Leonida.
-
-- Interactive bank tellers.
-- Animated transaction sequences.
-- Risk-based transaction outcomes.
-- Location-specific restrictions.
-- Police and security responses.
-- Integrated in-game cash transactions.
-
-Not every transaction is guaranteed to succeed. Manage your risk as your operation grows.
-
-### Immersive Character Animations
-
-ScammingVice features interactive animations designed to blend naturally with GTA VI gameplay.
-
-- Laptop typing.
-- Printer interactions.
-- Equipment handovers.
-- Cash exchanges.
-- Equipment placement and retrieval.
-- Repair animations.
-- Teller inspection sequences.
-- Security guard reactions.
-
-### Custom Phone Application
-
-Manage your entire operation through the dedicated ScammingVice phone application.
-
-- Inventory management.
-- BuckCoin cryptocurrency market.
-- Equipment management.
-- Product and supply tracking.
-- Transaction history.
-- Keyboard and controller navigation.
-
-### Persistent Progress
-
-Your operation continues across gameplay sessions.
-
-- Saved inventory.
-- Cryptocurrency balances.
-- Equipment condition.
-- Purchased products.
-- Transaction records.
-
-Back up your save data before installing updates.
-
-## Requirements
-
-- GTA VI — Build 1.0.2.1
-- VODKA RDNA
-- VISE 1.2.2 with Luau support
-- Standard VISE helper scripts and HUD
-- Included ScammingVice native transaction plugin
-
-## Standalone Compatibility
-
-ScammingVice is a standalone modification. Vice Hustling and Homestead are not required.
-
-## Current Version
-
-**v2.5.0 RC1 — Skimmers & Economy Update**
-
-This release introduces expanded equipment, mailbox activities, card gameplay, economy balancing, interface improvements, and native transaction support.
-
-As a release candidate, additional gameplay testing and community feedback are appreciated.
-
-## Credits & Acknowledgments
-
-- **Vice Hustling** — Inspiration for immersive criminal roleplay and alternative economy mechanics.
-- **VISE** — Scripting framework.
-- **VODKA** — Runtime environment.
-- **imjaelato (Trap Life)** — ScammingVice development and gameplay design.
-
-## Official GitHub
-
-https://github.com/imjaelato/ScammingVice
-
-Follow the repository for updates, source code, release notes, and future improvements.
-
-## Disclaimer
-
-ScammingVice is strictly intended for offline, fictional GTA VI Story Mode gameplay. All profiles, financial information, cryptocurrency, and transactions are fictional in-game mechanics. No real financial services or personal information are used.
-
-**Start small. Build your operation. Create your own Trap Life.**
-
-# ScammingVice v2.1.4 — Interaction & Immersion Update
-
-This update focuses on improving gameplay immersion, refining interaction controls, and creating a more seamless experience that blends naturally with GTA VI's native interface.
-
-## What's New
-
-**Unified Interaction Controls**
-- Press **F** to interact with laptops, equipment dealers, electronics vendors, and bank tellers.
-- Replaced the previous E-key interaction system.
-- Improved input handling to prevent accidental interactions while navigating menus.
-
-**Redesigned Transaction Countdowns**
-- Removed the previous on-screen progress bar.
-- Introduced native-style countdown timers directly above interaction locations.
-- Added dynamic TYPING, PRINTING CHECK, and INSPECTING CHECK prompts.
-- Countdown displays now use the game's native condensed font when available.
-- Retained the seven-second printing and inspection durations.
-
-**Bug Fixes & Improvements**
-- Fixed unintended interactions caused by arrow-key navigation.
-- Added protection against accidental phone application activation.
-- Improved prompt cleanup when printing or inspection is completed or cancelled.
-- Added fallback rendering for countdowns when native prompts are unavailable.
-- Removed the previous custom countdown font renderer.
-
-**Existing Progress**
-- No intentional changes to the economy, cryptocurrency market, equipment prices, or profile payouts.
-- Existing inventory and financial progress should remain compatible.
-
-## Updating
-
-Close the game, back up your ScammingVice save data, and replace your existing `ScammingVice.luau` with the updated version. Do not run multiple versions simultaneously.
-
-## Credits
-
-- **Vice Hustling** — Gameplay inspiration.
-- **VISE** — Scripting framework.
-- **VODKA** — Runtime environment.
-- **imjaelato (Trap Life)** — Development and gameplay design.
-
-Thank you for supporting ScammingVice. More updates and gameplay improvements are planned.
-
-**For offline Story Mode use only.**
+The original Trap Life release is filed under the GitHub tag `Script`. Follow the linked release for its historical package and notes.

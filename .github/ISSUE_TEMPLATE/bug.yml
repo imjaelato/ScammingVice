@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem in offline Story Mode.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Keep saves, ledgers, full logs and personal paths private. If a payment is uncertain, do not repeat it to reproduce the problem.
+  - type: input
+    id: build
+    attributes:
+      label: ZIP filename or build marker
+      placeholder: ScammingVice-v2.5.0-RC1.zip
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Game build, VISE version and input device
+      placeholder: GTA VI 1.0.2.1, VISE 1.2.2, keyboard and mouse
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation
+      options:
+        - Fresh install
+        - Upgrade
+        - Unsure
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do before the problem appeared?
+      description: Include the menu, location and controls you used.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

@@ -1,0 +1,18 @@
+name: Gameplay suggestion
+description: Suggest an improvement for offline Story Mode.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: What part of the game would you change?
+      description: Describe a moment when this would help.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should it work?
+      description: Include any controls, cost or balance changes you have in mind.
+    validations:
+      required: true
